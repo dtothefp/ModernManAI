@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(210, 20%, 98%);
+  --foreground: hsl(216, 19%, 16%);
+  --muted: hsl(220, 14%, 96%);
+  --muted-foreground: hsl(220, 8%, 46%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(216, 19%, 16%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(216, 19%, 16%);
+  --border: hsl(220, 13%, 91%);
+  --input: hsl(220, 13%, 91%);
+  --primary: hsl(142, 71%, 45%);
+  --primary-foreground: hsl(355, 7%, 97%);
+  --secondary: hsl(220, 14%, 96%);
+  --secondary-foreground: hsl(220, 9%, 46%);
+  --accent: hsl(220, 14%, 96%);
+  --accent-foreground: hsl(220, 9%, 46%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(210, 20%, 98%);
+  --ring: hsl(142, 71%, 45%);
+  --radius: 0.5rem;
+  
+  /* Custom ModernMan.ai Colors */
+  --forest-50: hsl(140, 57%, 95%);
+  --forest-100: hsl(141, 46%, 87%);
+  --forest-200: hsl(142, 46%, 76%);
+  --forest-300: hsl(142, 46%, 62%);
+  --forest-400: hsl(142, 47%, 48%);
+  --forest-500: hsl(142, 48%, 38%);
+  --forest-600: hsl(142, 49%, 30%);
+  --forest-700: hsl(142, 44%, 25%);
+  --forest-800: hsl(143, 64%, 20%);
+  --forest-900: hsl(143, 61%, 17%);
+  
+  --sage-50: hsl(134, 20%, 96%);
+  --sage-100: hsl(138, 17%, 91%);
+  --sage-200: hsl(140, 17%, 83%);
+  --sage-300: hsl(141, 16%, 71%);
+  --sage-400: hsl(142, 16%, 56%);
+  --sage-500: hsl(143, 16%, 44%);
+  --sage-600: hsl(143, 16%, 36%);
+  --sage-700: hsl(143, 17%, 30%);
+  --sage-800: hsl(144, 17%, 25%);
+  --sage-900: hsl(144, 18%, 21%);
+  
+  --amber-400: hsl(32, 89%, 68%);
+  --amber-500: hsl(16, 75%, 62%);
+  
+  --healing-600: hsl(186, 46%, 27%);
+  --healing-700: hsl(186, 46%, 22%);
+}
+
+.dark {
+  --background: hsl(143, 64%, 20%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(143, 17%, 25%);
+  --muted-foreground: hsl(144, 10%, 65%);
+  --popover: hsl(143, 64%, 20%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(143, 64%, 20%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(143, 17%, 25%);
+  --input: hsl(143, 17%, 25%);
+  --primary: hsl(143, 16%, 44%);
+  --primary-foreground: hsl(355, 7%, 97%);
+  --secondary: hsl(143, 17%, 25%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(143, 17%, 25%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62%, 30%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(143, 16%, 44%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-inter antialiased bg-background text-foreground;
+  }
+}
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+/* Font Classes */
+.font-inter { font-family: 'Inter', sans-serif; }
+.font-space { font-family: 'Space Grotesk', sans-serif; }
+
+/* Nature Background Images */
+.bg-nature-1 {
+  background-image: linear-gradient(rgba(27, 67, 50, 0.7), rgba(27, 67, 50, 0.7)), url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.bg-nature-2 {
+  background-image: linear-gradient(rgba(27, 67, 50, 0.6), rgba(27, 67, 50, 0.6)), url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.bg-nature-3 {
+  background-image: linear-gradient(rgba(27, 67, 50, 0.7), rgba(27, 67, 50, 0.7)), url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.bg-nature-dashboard {
+  background-image: linear-gradient(rgba(27, 67, 50, 0.5), rgba(27, 67, 50, 0.5)), url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Custom Color Classes */
+.text-sage-400 { color: var(--sage-400); }
+.text-sage-300 { color: hsl(141, 16%, 75%); }
+.text-amber-400 { color: var(--amber-400); }
+.bg-sage-500 { background-color: var(--sage-500); }
+.bg-sage-500\/20 { background-color: hsl(143, 16%, 44%, 0.2); }
+.border-sage-400 { border-color: var(--sage-400); }
+.border-sage-500 { border-color: var(--sage-500); }
+.focus\:border-sage-400:focus { border-color: var(--sage-400); }
+
+/* Glass Effect */
+.glass-effect {
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Organic Shadow */
+.organic-shadow {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+/* Smooth Transitions */
+.transition-all-smooth {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Input Organic Effect */
+.input-organic {
+  transition: all 0.3s ease;
+}
+
+.input-organic:focus {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px -5px rgba(67, 133, 111, 0.2);
+}
+
+/* Button Organic Effect */
+.btn-organic {
+  background: linear-gradient(135deg, hsl(143, 16%, 44%) 0%, hsl(142, 48%, 38%) 100%);
+  transition: all 0.3s ease;
+  color: white;
+  border: none;
+}
+
+.btn-organic:hover {
+  background: linear-gradient(135deg, hsl(142, 16%, 50%) 0%, hsl(142, 47%, 48%) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px -5px rgba(82, 121, 111, 0.4);
+}
+
+/* Fade In Animation */
+.fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(20px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+/* Loading Spinner */
+.loading-spinner {
+  border: 3px solid rgba(82, 121, 111, 0.3);
+  border-radius: 50%;
+  border-top: 3px solid hsl(143, 16%, 44%);
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Override shadcn button styles for organic buttons */
+.btn-organic.btn-organic {
+  background: linear-gradient(135deg, hsl(143, 16%, 44%) 0%, hsl(142, 48%, 38%) 100%);
+  color: white;
+}
+
+.btn-organic.btn-organic:hover {
+  background: linear-gradient(135deg, hsl(142, 16%, 50%) 0%, hsl(142, 47%, 48%) 100%);
+}
