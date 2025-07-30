@@ -13,7 +13,7 @@ export default function LandingPage() {
   }, [user, setLocation]);
 
   const handleGetStarted = () => {
-    setLocation("/auth");
+    setLocation("/survey");
   };
 
   const handleSignIn = () => {
