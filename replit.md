@@ -27,11 +27,11 @@ Preferred communication style: Simple, everyday language.
 
 ### Database Architecture
 - **Database**: PostgreSQL with environment-specific configurations
-- **Development**: Uses `DATABASE_URL_DEV` for local development database
-- **Production**: Uses `DATABASE_URL_PROD` for deployed application database
+- **Development**: Uses `DATABASE_URL` for local development database
+- **Production**: Uses `DATABASE_URL_PROD` for deployed application (Supabase)
 - **ORM**: Drizzle ORM for type-safe database operations
 - **Schema Management**: Drizzle Kit for migrations
-- **Connection**: Neon serverless with WebSocket support
+- **Connection**: Neon serverless with WebSocket support for development, Supabase pooler for production
 - **Session Storage**: PostgreSQL sessions using connect-pg-simple
 
 ## Key Components
