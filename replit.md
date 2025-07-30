@@ -26,10 +26,13 @@ Preferred communication style: Simple, everyday language.
 - **Security**: CORS, session management, and password hashing with scrypt
 
 ### Database Architecture
-- **Database**: PostgreSQL (configured for Neon serverless)
+- **Database**: PostgreSQL with environment-specific configurations
+- **Development**: Uses `DATABASE_URL_DEV` for local development database
+- **Production**: Uses `DATABASE_URL_PROD` for deployed application database
 - **ORM**: Drizzle ORM for type-safe database operations
 - **Schema Management**: Drizzle Kit for migrations
 - **Connection**: Neon serverless with WebSocket support
+- **Session Storage**: PostgreSQL sessions using connect-pg-simple
 
 ## Key Components
 
