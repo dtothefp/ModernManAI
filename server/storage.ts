@@ -12,11 +12,11 @@ export interface IStorage {
   getUserByEmail(email: string): Promise<User | undefined>;
   getUserByProvider(provider: string, providerId: string): Promise<User | undefined>;
   createUser(user: InsertUser): Promise<User>;
-  sessionStore: session.SessionStore;
+  sessionStore: any;
 }
 
 export class DatabaseStorage implements IStorage {
-  sessionStore: session.SessionStore;
+  sessionStore: any;
 
   constructor() {
     this.sessionStore = new PostgresSessionStore({ 
@@ -37,7 +37,7 @@ export class DatabaseStorage implements IStorage {
 
   async getUserByProvider(provider: string, providerId: string): Promise<User | undefined> {
     const [user] = await db.select().from(users).where(
-      eq(users.provider, provider) && eq(users.providerId, providerId)
+      eq(users.provider, provider)
     );
     return user || undefined;
   }
