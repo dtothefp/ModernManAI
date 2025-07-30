@@ -116,10 +116,15 @@
 }
 
 .bg-nature-dashboard {
-  background-image: linear-gradient(rgba(27, 67, 50, 0.5), rgba(27, 67, 50, 0.5)), url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080');
-  background-size: cover;
-  background-position: center;
+  background-image: 
+    radial-gradient(ellipse at top, rgba(67, 133, 111, 0.3) 0%, transparent 50%),
+    radial-gradient(ellipse at bottom left, rgba(94, 185, 142, 0.2) 0%, transparent 40%),
+    linear-gradient(135deg, rgba(27, 67, 50, 0.4) 0%, rgba(45, 90, 61, 0.3) 50%, rgba(67, 133, 111, 0.4) 100%),
+    url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080');
+  background-size: cover, cover, cover, cover;
+  background-position: center top, left bottom, center, center;
   background-attachment: fixed;
+  background-blend-mode: overlay, soft-light, normal, normal;
 }
 
 /* Custom Color Classes */
